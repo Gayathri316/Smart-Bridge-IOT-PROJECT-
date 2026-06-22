@@ -51,19 +51,17 @@ waterproofing the components to protect them from water damage.
 #include<Servo.h>
 ```
 
-**==> picture [452 x 37] intentionally omitted <==**
 
 ```
 #include<Servo.h>
 ```
 
-**==> picture [452 x 37] intentionally omitted <==**
+
 
 ```
 Servotap_servo;
 ```
 
-**==> picture [452 x 37] intentionally omitted <==**
 
 ```
 intsensor_pin=4;
@@ -77,7 +75,7 @@ inttap_servo_pin=5;
 intval;
 ```
 
-**==> picture [452 x 37] intentionally omitted <==**
+
 
 ```
 voidsetup(){
@@ -91,13 +89,13 @@ pinMode(sensor_pin,INPUT);
 tap_servo.attach(tap_servo_pin);
 ```
 
-**==> picture [452 x 37] intentionally omitted <==**
+
 
 ```
 }
 ```
 
-**==> picture [452 x 37] intentionally omitted <==**
+
 
 ```
 voidloop(){
@@ -109,7 +107,7 @@ Serial.
 println(val);
 ```
 
-**==> picture [452 x 36] intentionally omitted <==**
+
 
 ```
 if(val==0)
